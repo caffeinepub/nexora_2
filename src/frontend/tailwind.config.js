@@ -14,8 +14,9 @@ export default {
         },
         extend: {
             fontFamily: {
-                sans: ['Outfit', 'system-ui', 'sans-serif'],
-                display: ['Bricolage Grotesque', 'system-ui', 'sans-serif'],
+                display: ['Fraunces', 'Georgia', 'serif'],
+                body: ['Figtree', 'system-ui', 'sans-serif'],
+                sans: ['Figtree', 'system-ui', 'sans-serif'],
             },
             colors: {
                 border: 'oklch(var(--border))',
@@ -51,39 +52,19 @@ export default {
                     DEFAULT: 'oklch(var(--card))',
                     foreground: 'oklch(var(--card-foreground))'
                 },
-                chart: {
-                    1: 'oklch(var(--chart-1))',
-                    2: 'oklch(var(--chart-2))',
-                    3: 'oklch(var(--chart-3))',
-                    4: 'oklch(var(--chart-4))',
-                    5: 'oklch(var(--chart-5))'
-                },
-                gold: {
-                    DEFAULT: 'oklch(0.85 0.17 88)',
-                    light: 'oklch(0.92 0.12 88)',
-                    dark: 'oklch(0.72 0.20 80)',
-                },
-                teal: {
-                    game: 'oklch(0.70 0.14 195)',
-                },
-                coral: {
-                    game: 'oklch(0.62 0.22 25)',
-                },
-                green: {
-                    game: 'oklch(0.68 0.17 145)',
-                }
+                gold: 'oklch(0.84 0.19 88)',
             },
             borderRadius: {
                 lg: 'var(--radius)',
                 md: 'calc(var(--radius) - 4px)',
                 sm: 'calc(var(--radius) - 8px)',
                 xl: 'calc(var(--radius) + 4px)',
-                '2xl': 'calc(var(--radius) + 8px)',
+                '2xl': 'calc(var(--radius) + 16px)',
+                '3xl': 'calc(var(--radius) + 24px)',
             },
             boxShadow: {
-                gold: '0 4px 20px oklch(0.85 0.17 88 / 0.4)',
-                'gold-lg': '0 8px 32px oklch(0.85 0.17 88 / 0.5)',
-                card: '0 4px 24px oklch(0 0 0 / 0.4)',
+                gold: '0 4px 20px oklch(0.84 0.19 88 / 0.4)',
+                'gold-lg': '0 8px 40px oklch(0.84 0.19 88 / 0.5)',
             },
             keyframes: {
                 'accordion-down': {

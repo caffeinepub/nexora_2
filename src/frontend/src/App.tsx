@@ -1,5 +1,5 @@
-import AlmondsPage from "./AlmondsPage";
+import StorybookCoverPage from "./StorybookCoverPage";
 
 export default function App() {
-  return <AlmondsPage />;
+  return <StorybookCoverPage />;
 }

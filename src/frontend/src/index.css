@@ -1,14 +1,14 @@
 @font-face {
-  font-family: "Playfair Display";
-  src: url("/assets/fonts/PlayfairDisplay-Variable.woff2") format("woff2");
+  font-family: "Fraunces";
+  src: url("/assets/fonts/Fraunces-Variable.woff2") format("woff2");
   font-weight: 100 900;
   font-display: swap;
 }
 
 @font-face {
-  font-family: "Crimson Pro";
-  src: url("/assets/fonts/CrimsonPro-Variable.woff2") format("woff2");
-  font-weight: 200 900;
+  font-family: "Figtree";
+  src: url("/assets/fonts/Figtree-Variable.woff2") format("woff2");
+  font-weight: 300 900;
   font-display: swap;
 }
 
@@ -17,26 +17,36 @@
 @tailwind utilities;
 
 :root {
-  --background: 0.97 0.01 80;
-  --foreground: 0.2 0.05 60;
-  --card: 1 0 0;
-  --card-foreground: 0.2 0.05 60;
-  --popover: 1 0 0;
-  --popover-foreground: 0.2 0.05 60;
-  --primary: 0.45 0.13 65;
-  --primary-foreground: 0.97 0.02 80;
-  --secondary: 0.93 0.03 75;
-  --secondary-foreground: 0.3 0.08 60;
-  --muted: 0.95 0.02 75;
-  --muted-foreground: 0.55 0.06 65;
-  --accent: 0.7 0.14 75;
-  --accent-foreground: 0.2 0.05 60;
+  /* Islamic night garden palette — deep teal sky with gold accents */
+  --background: 0.97 0.01 200;
+  --foreground: 0.18 0.08 220;
+  --card: 0.99 0.005 200;
+  --card-foreground: 0.18 0.08 220;
+  --popover: 0.99 0.005 200;
+  --popover-foreground: 0.18 0.08 220;
+  --primary: 0.58 0.18 175;
+  --primary-foreground: 0.99 0.005 200;
+  --secondary: 0.92 0.05 185;
+  --secondary-foreground: 0.25 0.1 200;
+  --muted: 0.93 0.03 190;
+  --muted-foreground: 0.52 0.08 200;
+  --accent: 0.82 0.17 88;
+  --accent-foreground: 0.18 0.08 220;
   --destructive: 0.55 0.2 25;
   --destructive-foreground: 0.97 0.01 25;
-  --border: 0.88 0.04 75;
-  --input: 0.88 0.04 75;
-  --ring: 0.55 0.12 65;
-  --radius: 0.5rem;
+  --border: 0.86 0.05 190;
+  --input: 0.86 0.05 190;
+  --ring: 0.58 0.18 175;
+  --radius: 0.75rem;
+
+  /* Story-specific tokens */
+  --story-bg-start: 0.22 0.07 250;
+  --story-bg-end: 0.16 0.09 230;
+  --story-title: 0.92 0.12 88;
+  --story-subtitle: 0.75 0.14 175;
+  --story-caption: 0.55 0.07 220;
+  --story-frame: 0.72 0.19 75;
+  --gold: 0.84 0.19 88;
 }
 
 @layer base {
@@ -47,6 +57,45 @@
   body {
     background: oklch(var(--background));
     color: oklch(var(--foreground));
-    font-family: "Crimson Pro", Georgia, serif;
+    font-family: "Figtree", system-ui, sans-serif;
   }
+}
+
+.bg-story-bg {
+  background: linear-gradient(
+    160deg,
+    oklch(var(--story-bg-start)) 0%,
+    oklch(0.19 0.08 240) 40%,
+    oklch(var(--story-bg-end)) 100%
+  );
+}
+
+.text-story-title {
+  color: oklch(var(--story-title));
+}
+.text-story-subtitle {
+  color: oklch(var(--story-subtitle));
+}
+.text-story-caption {
+  color: oklch(var(--story-caption));
+}
+.text-story-frame {
+  color: oklch(var(--story-frame));
+}
+.text-muted-story {
+  color: oklch(var(--story-caption));
+}
+.text-gold {
+  color: oklch(var(--gold));
+}
+.fill-gold {
+  fill: oklch(var(--gold));
+}
+.bg-gradient-story-frame {
+  background: linear-gradient(
+    135deg,
+    oklch(var(--gold)),
+    oklch(var(--story-frame)),
+    oklch(var(--gold))
+  );
 }
